@@ -1,0 +1,47 @@
+body {
+  background-color: ivory;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.pricing-card {
+  text-align: center;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid lightgray;
+  background: white;
+}
+
+.highlight {
+  border: 2px solid dodgerblue;
+  background: aliceblue;
+}
+
+.toggle-btn { cursor: pointer; }
+
+.discount-badge {
+  padding: 3px 8px;
+  font-size: 14px;
+  background: mediumseagreen;
+  color: white;
+  border-radius: 5px;
+  margin-left: 8px;
+}
+
+.feature-table th, .feature-table td {
+  border: 1px solid lightgray;
+  padding: 10px;
+}
+
+.logos img {
+  max-height: 50px;
+  margin: 15px;
+  filter: grayscale(100%);
+}
+
+.testimonial {
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
